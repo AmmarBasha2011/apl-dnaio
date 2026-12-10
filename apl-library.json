@@ -3,7 +3,7 @@
  "package": "dnaio",
  "version": "1.0.0",
  "title": "مكتبة dnaio للغة APL",
- "description": "مكتبة dnaio للغة APL. كلمات عربية للغة APL تلف حزمة dnaio.",
+ "description": "قراءة ملفات FASTA وFASTQ وكتابتها بكفاءة بأسماء عربية: فتح الملفات والقراءة المزدوجة.",
  "entry": "dnaio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
